@@ -1,0 +1,50 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import ScrollReveal from '../components/ScrollReveal.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Work — Case Studies | XPRTS">
+  <Navbar />
+  <main>
+    <section class="h-80 flex items-center justify-center bg-bg-light pt-40">
+      <div class="container mx-auto px-4 text-center">
+        <h1 class="text-5xl md:text-6xl font-serif font-bold">Our Work</h1>
+        <p class="text-xl text-text-secondary mt-4">Proven success across diverse industries.</p>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container mx-auto px-4">
+        <SectionHeading title="Case Studies" subtitle="Real projects, real results." />
+        <div class="space-y-16 mt-12">
+          <ScrollReveal><div class="p-8 bg-bg-light rounded-lg"><h3 class="text-3xl font-serif font-bold mb-4">Foreign Market Entry</h3><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Challenge:</strong> Mid-size consulting firm needed to expand internationally.</p><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Solution:</strong> Developed market entry strategy and tender guidance.</p><p class="text-text-secondary"><strong class="text-accent-gold">Outcome:</strong> Successfully entered new market with $2.5M in initial contracts.</p></div></ScrollReveal>
+          <ScrollReveal delay={100}><div class="p-8 bg-bg-light rounded-lg"><h3 class="text-3xl font-serif font-bold mb-4">Major Bank Procurement</h3><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Challenge:</strong> Critical once-a-decade procurement with complex requirements.</p><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Solution:</strong> Strategic pricing support and proposal development.</p><p class="text-text-secondary"><strong class="text-accent-gold">Outcome:</strong> Won $15M contract with major financial institution.</p></div></ScrollReveal>
+          <ScrollReveal delay={200}><div class="p-8 bg-bg-light rounded-lg"><h3 class="text-3xl font-serif font-bold mb-4">GOCO Agency Transition</h3><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Challenge:</strong> Government facility transitioning to new operating model.</p><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Solution:</strong> Designed policies and processes for contract decision-making.</p><p class="text-text-secondary"><strong class="text-accent-gold">Outcome:</strong> Seamless transition with 12% cost reduction.</p></div></ScrollReveal>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-bg-light">
+      <div class="container mx-auto px-4">
+        <SectionHeading label="Impact" title="By The Numbers" />
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mt-12">
+          <ScrollReveal><div class="text-center p-8 bg-dark rounded-lg"><p class="text-5xl font-serif font-bold text-accent-gold">$100M+</p><p class="text-text-secondary">Contract Value</p></div></ScrollReveal>
+          <ScrollReveal delay={100}><div class="text-center p-8 bg-dark rounded-lg"><p class="text-5xl font-serif font-bold text-accent-gold">50+</p><p class="text-text-secondary">Projects</p></div></ScrollReveal>
+          <ScrollReveal delay={200}><div class="text-center p-8 bg-dark rounded-lg"><p class="text-5xl font-serif font-bold text-accent-gold">95%</p><p class="text-text-secondary">Satisfaction</p></div></ScrollReveal>
+          <ScrollReveal delay={300}><div class="text-center p-8 bg-dark rounded-lg"><p class="text-5xl font-serif font-bold text-accent-gold">12+</p><p class="text-text-secondary">Years Avg</p></div></ScrollReveal>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 text-center bg-dark border-t border-gold/20">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl font-serif font-bold mb-4">Ready to Succeed?</h2>
+        <a href="/contact" class="btn btn-filled">Start Your Project</a>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

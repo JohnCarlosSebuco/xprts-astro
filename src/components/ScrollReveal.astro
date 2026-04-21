@@ -1,0 +1,33 @@
+---
+interface Props {
+  delay?: number;
+}
+
+const { delay = 0 } = Astro.props;
+---
+
+<div class="reveal-element" data-delay={delay}>
+  <slot />
+</div>
+
+<script>
+  const revealElements = document.querySelectorAll('.reveal-element');
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const el = entry.target as HTMLElement;
+          const delay = parseInt(el.getAttribute('data-delay') || '0');
+          setTimeout(() => {
+            el.classList.add('visible');
+          }, delay);
+          observer.unobserve(el);
+        }
+      });
+    },
+    { threshold: 0.1 }
+  );
+
+  revealElements.forEach((el) => observer.observe(el));
+</script>

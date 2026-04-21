@@ -1,0 +1,38 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import ScrollReveal from '../components/ScrollReveal.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Services — XPRTS Consulting">
+  <Navbar />
+  <main>
+    <section class="h-80 flex items-center justify-center bg-bg-light pt-40">
+      <div class="container mx-auto px-4 text-center">
+        <h1 class="text-5xl md:text-6xl font-serif font-bold">Our Services</h1>
+        <p class="text-xl text-text-secondary mt-4">Comprehensive consulting solutions tailored to your needs.</p>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <ScrollReveal><div class="p-8 bg-bg-light rounded-lg border border-gold/20"><h3 class="text-2xl font-serif font-bold mb-3">Proposal Support</h3><p class="text-text-secondary mb-4">Expert guidance through RFP analysis, compliance, writing, and submission. We help you win contracts.</p><ul class="space-y-2 text-sm text-text-secondary"><li>✓ RFP Analysis & Compliance</li><li>✓ Proposal Writing</li><li>✓ Quality Reviews</li></ul></div></ScrollReveal>
+          <ScrollReveal delay={100}><div class="p-8 bg-bg-light rounded-lg border border-gold/20"><h3 class="text-2xl font-serif font-bold mb-3">Pricing Strategy</h3><p class="text-text-secondary mb-4">Develop competitive, profitable pricing from cost modeling to fee optimization.</p><ul class="space-y-2 text-sm text-text-secondary"><li>✓ Cost Modeling</li><li>✓ Pricing Analysis</li><li>✓ Fee Optimization</li></ul></div></ScrollReveal>
+          <ScrollReveal delay={200}><div class="p-8 bg-bg-light rounded-lg border border-gold/20"><h3 class="text-2xl font-serif font-bold mb-3">Business Development</h3><p class="text-text-secondary mb-4">Strategic guidance to identify, pursue, and win new business opportunities.</p><ul class="space-y-2 text-sm text-text-secondary"><li>✓ Market Analysis</li><li>✓ Opportunity Assessment</li><li>✓ Growth Strategy</li></ul></div></ScrollReveal>
+          <ScrollReveal delay={300}><div class="p-8 bg-bg-light rounded-lg border border-gold/20"><h3 class="text-2xl font-serif font-bold mb-3">Process Development</h3><p class="text-text-secondary mb-4">Design and implement efficient processes that increase productivity and profitability.</p><ul class="space-y-2 text-sm text-text-secondary"><li>✓ Process Mapping</li><li>✓ Implementation Support</li><li>✓ Training & Documentation</li></ul></div></ScrollReveal>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 text-center bg-dark border-t border-gold/20">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl font-serif font-bold mb-4">Ready to Get Started?</h2>
+        <a href="/contact" class="btn btn-filled">Request a Consultation</a>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

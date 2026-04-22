@@ -85,3 +85,24 @@ button, a {
     grid-template-columns: 1fr !important;
   }
 }
+
+/* Scroll Reveal Animations */
+@keyframes scrollReveal {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.scroll-reveal.in-view {
+  animation: scrollReveal 0.8s ease forwards;
+}

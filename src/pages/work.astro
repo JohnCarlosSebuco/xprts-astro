@@ -8,86 +8,77 @@ import Footer from '../components/Footer.astro';
   <Navbar />
   <main>
     <!-- Hero -->
-    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); min-height: 70vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
-      <div style="max-width: 56rem; margin: 0 auto; text-align: center;">
+    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); min-height: 70vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; position: relative; overflow: hidden;">
+      <div style="position: absolute; bottom: -30%; right: -20%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(201, 168, 76, 0.1) 0%, transparent 70%); border-radius: 50%; animation: float 25s ease-in-out infinite;"></div>
+      
+      <div style="max-width: 56rem; margin: 0 auto; text-align: center; position: relative; z-index: 1;">
+        <p style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem;">Proven Results</p>
         <h1 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1.5rem; font-weight: bold;">Case Studies</h1>
-        <p style="color: #B8BCC6; font-size: 1.1rem;">Real results from real clients across diverse industries and markets.</p>
+        <p style="color: #B8BCC6; font-size: 1.1rem; font-weight: 300;">Real clients. Real results. Real growth.</p>
       </div>
     </section>
 
-    <!-- Case Studies Grid -->
-    <section style="background-color: #0D0F14; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+    <!-- Case Studies -->
+    <section style="background-color: #0D0F14; padding-top: 6rem; padding-bottom: 6rem; padding-left: 1.5rem; padding-right: 1.5rem;">
       <div style="max-width: 72rem; margin: 0 auto;">
         <div style="display: grid; grid-template-columns: 1fr; gap: 2.5rem;">
-          <!-- Case Study 1 -->
-          <div style="padding: 2.5rem; border-radius: 8px; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'">
+          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
             <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-              <span style="display: inline-block; padding: 0.5rem 1rem; background-color: #C9A84C; color: #0D0F14; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">Defense & Government</span>
+              <span style="display: inline-block; padding: 0.5rem 1rem; background: linear-gradient(135deg, #C9A84C, #E0C074); color: #0D0F14; border-radius: 6px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Defense & Gov</span>
             </div>
-            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Proposal Excellence Program</h3>
-            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Challenge:</strong> A defense contractor needed to improve proposal quality and win rates across multiple contract vehicles.</p>
-            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Solution:</strong> Implemented comprehensive proposal support, pricing strategy refinement, and management review processes.</p>
-            <p style="color: #C9A84C;"><strong>Result:</strong> 35% increase in win rate; partnerships spanning 25+ years and counting.</p>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 1rem; font-weight: bold;">25+ Year Partnership</h3>
+            <p style="color: #B8BCC6; margin-bottom: 1rem; line-height: 1.7;"><strong style="color: #C9A84C;">Challenge:</strong> A major defense contractor needed ongoing proposal excellence and pricing strategy support.</p>
+            <p style="color: #C9A84C; font-weight: bold;">Result: 35% win rate increase. 25+ year partnership.</p>
           </div>
 
-          <!-- Case Study 2 -->
-          <div style="padding: 2.5rem; border-radius: 8px; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'">
+          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
             <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-              <span style="display: inline-block; padding: 0.5rem 1rem; background-color: #C9A84C; color: #0D0F14; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">Federal Services</span>
+              <span style="display: inline-block; padding: 0.5rem 1rem; background: linear-gradient(135deg, #C9A84C, #E0C074); color: #0D0F14; border-radius: 6px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Federal Services</span>
             </div>
-            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">From Sketch to Submission</h3>
-            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Challenge:</strong> A $1B federal services contractor had rough estimates and needed polished, comprehensive proposals.</p>
-            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Solution:</strong> Transformed raw content into professional proposals with strategic messaging and compelling visual design.</p>
-            <p style="color: #C9A84C;"><strong>Result:</strong> "Her impact was turning our sketch into art." Successful submissions across multiple opportunities.</p>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 1rem; font-weight: bold;">$1B Contractor: Sketch to Art</h3>
+            <p style="color: #B8BCC6; margin-bottom: 1rem; line-height: 1.7;"><strong style="color: #C9A84C;">Challenge:</strong> Rough estimates needed transformation into polished, winning proposals.</p>
+            <p style="color: #C9A84C; font-weight: bold;">Result: "Her impact was turning our sketch into art." Successful wins across multiple opportunities.</p>
           </div>
 
-          <!-- Case Study 3 -->
-          <div style="padding: 2.5rem; border-radius: 8px; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'">
+          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
             <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-              <span style="display: inline-block; padding: 0.5rem 1rem; background-color: #C9A84C; color: #0D0F14; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">Commercial & International</span>
+              <span style="display: inline-block; padding: 0.5rem 1rem; background: linear-gradient(135deg, #C9A84C, #E0C074); color: #0D0F14; border-radius: 6px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">International</span>
             </div>
-            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">International Market Expansion</h3>
-            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Challenge:</strong> An established firm wanted to expand into new international markets but lacked strategy and expertise.</p>
-            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Solution:</strong> Conducted market assessment, developed entry strategy, and provided ongoing business development support.</p>
-            <p style="color: #C9A84C;"><strong>Result:</strong> Successfully established operations in three new markets within 18 months.</p>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 1rem; font-weight: bold;">Global Market Expansion</h3>
+            <p style="color: #B8BCC6; margin-bottom: 1rem; line-height: 1.7;"><strong style="color: #C9A84C;">Challenge:</strong> Established firm needed strategic entry into three new international markets.</p>
+            <p style="color: #C9A84C; font-weight: bold;">Result: Operations established in 3 markets within 18 months.</p>
           </div>
 
-          <!-- Case Study 4 -->
-          <div style="padding: 2.5rem; border-radius: 8px; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'">
+          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
             <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-              <span style="display: inline-block; padding: 0.5rem 1rem; background-color: #C9A84C; color: #0D0F14; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">Federal Transition</span>
+              <span style="display: inline-block; padding: 0.5rem 1rem; background: linear-gradient(135deg, #C9A84C, #E0C074); color: #0D0F14; border-radius: 6px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;">Small Business</span>
             </div>
-            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">SB/8(a) Federal Transition</h3>
-            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Challenge:</strong> A small business needed to navigate the complex transition out of the 8(a) program while growing revenue.</p>
-            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Solution:</strong> Provided strategic planning, business development support, and operational guidance throughout the transition period.</p>
-            <p style="color: #C9A84C;"><strong>Result:</strong> Successful transition with sustained revenue growth and expanded market reach.</p>
-          </div>
-
-          <!-- Case Study 5 -->
-          <div style="padding: 2.5rem; border-radius: 8px; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'">
-            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-              <span style="display: inline-block; padding: 0.5rem 1rem; background-color: #C9A84C; color: #0D0F14; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">Pricing Strategy</span>
-            </div>
-            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Executive Compensation Restructuring</h3>
-            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Challenge:</strong> A contractor needed to optimize executive compensation packages while remaining competitive.</p>
-            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Solution:</strong> Analyzed market data, assessed indirect costs, and developed optimized compensation structures.</p>
-            <p style="color: #C9A84C;"><strong>Result:</strong> Improved compensation structure that enhanced competitiveness while maintaining profitability.</p>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 1rem; font-weight: bold;">8(a) Program Transition</h3>
+            <p style="color: #B8BCC6; margin-bottom: 1rem; line-height: 1.7;"><strong style="color: #C9A84C;">Challenge:</strong> Navigate complex 8(a) program graduation while scaling revenue.</p>
+            <p style="color: #C9A84C; font-weight: bold;">Result: Successful transition with sustained growth and expanded market reach.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- CTA -->
-    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center;">
+    <section style="background: linear-gradient(135deg, #C9A84C 0%, #E0C074 100%); padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center;">
       <div style="max-width: 56rem; margin: 0 auto;">
-        <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1.5rem; font-weight: bold;">Ready to Create Your Success Story?</h2>
-        <p style="color: #B8BCC6; font-size: 1.05rem; margin-bottom: 2rem; line-height: 1.8;">
-          Let's discuss how XPRTS can help you achieve your strategic objectives.
+        <h2 style="color: #0D0F14; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1.5rem; font-weight: bold;">Create Your Success Story</h2>
+        <p style="color: rgba(13, 15, 20, 0.85); font-size: 1.05rem; margin-bottom: 2rem;">
+          Let's discuss how XPRTS can drive growth for your organization.
         </p>
-        <a href="/contact" style="display: inline-block; padding: 1rem 2.5rem; background-color: #C9A84C; color: #0D0F14; font-weight: 600; border-radius: 6px; text-decoration: none; font-size: 0.95rem;">Start a Conversation</a>
+        <a href="/contact" style="display: inline-block; padding: 1rem 2.5rem; background-color: #0D0F14; color: #E0C074; font-weight: 700; border-radius: 8px; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 32px rgba(0, 0, 0, 0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">Start Conversation</a>
       </div>
     </section>
   </main>
 
   <Footer />
+
+  <style>
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-40px); }
+    }
+  </style>
 </Layout>

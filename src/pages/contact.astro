@@ -8,40 +8,37 @@ import Footer from '../components/Footer.astro';
   <Navbar />
   <main>
     <!-- Hero -->
-    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); min-height: 60vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
-      <div style="max-width: 56rem; margin: 0 auto; text-align: center;">
+    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); min-height: 60vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; position: relative; overflow: hidden;">
+      <div style="position: absolute; top: -40%; left: -10%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(201, 168, 76, 0.1) 0%, transparent 70%); border-radius: 50%; animation: float 25s ease-in-out infinite;"></div>
+      
+      <div style="max-width: 56rem; margin: 0 auto; text-align: center; position: relative; z-index: 1;">
+        <p style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem;">Let's Connect</p>
         <h1 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1.5rem; font-weight: bold;">Get in Touch</h1>
-        <p style="color: #B8BCC6; font-size: 1.1rem;">Ready to discuss how XPRTS can support your strategic goals? Let's connect.</p>
+        <p style="color: #B8BCC6; font-size: 1.1rem; font-weight: 300;">Ready to discuss how XPRTS can support your strategic goals.</p>
       </div>
     </section>
 
     <!-- Contact Section -->
-    <section style="background-color: #0D0F14; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
-      <div style="max-width: 72rem; margin: 0 auto;">
+    <section style="background-color: #0D0F14; padding-top: 6rem; padding-bottom: 6rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+      <div style="max-width: 80rem; margin: 0 auto;">
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
           <!-- Contact Info -->
           <div>
-            <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.25rem; margin-bottom: 2rem; font-weight: bold;">Contact Information</h2>
+            <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.25rem; margin-bottom: 2.5rem; font-weight: bold;">Contact Information</h2>
             
-            <div style="margin-bottom: 2rem;">
-              <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: bold;">Phone</h3>
-              <a href="tel:+15551234567" style="color: #B8BCC6; font-size: 1rem; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#B8BCC6'">(555) 123-4567</a>
+            <div style="margin-bottom: 2rem; padding: 1.75rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.2); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.5)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.2)'">
+              <p style="color: #C9A84C; font-weight: 700; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 2px; margin-bottom: 0.5rem;">Phone</p>
+              <a href="tel:+15551234567" style="color: #FFFFFF; font-size: 1.1rem; text-decoration: none; transition: color 0.3s ease; font-weight: 500;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#FFFFFF'">(555) 123-4567</a>
             </div>
 
-            <div style="margin-bottom: 2rem;">
-              <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: bold;">Email</h3>
-              <a href="mailto:hello@xprts.com" style="color: #B8BCC6; font-size: 1rem; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#B8BCC6'">hello@xprts.com</a>
+            <div style="margin-bottom: 2rem; padding: 1.75rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.2); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.5)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.2)'">
+              <p style="color: #C9A84C; font-weight: 700; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 2px; margin-bottom: 0.5rem;">Email</p>
+              <a href="mailto:hello@xprts.com" style="color: #FFFFFF; font-size: 1.1rem; text-decoration: none; transition: color 0.3s ease; font-weight: 500;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#FFFFFF'">hello@xprts.com</a>
             </div>
 
-            <div style="margin-bottom: 2rem;">
-              <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: bold;">Website</h3>
-              <a href="https://www.xprts.co" style="color: #B8BCC6; font-size: 1rem; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#B8BCC6'">www.xprts.co</a>
-            </div>
-
-            <div style="padding: 1.5rem; border-radius: 8px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.15);">
-              <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">
-                Whether you have questions, need a consultation, or want to discuss a potential project, we'd love to hear from you. Reach out using any of the methods above or fill out the form to the right.
-              </p>
+            <div style="padding: 1.75rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.2); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.5)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.2)'">
+              <p style="color: #C9A84C; font-weight: 700; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 2px; margin-bottom: 0.5rem;">Website</p>
+              <a href="https://www.xprts.co" style="color: #FFFFFF; font-size: 1.1rem; text-decoration: none; transition: color 0.3s ease; font-weight: 500;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#FFFFFF'">www.xprts.co</a>
             </div>
           </div>
 
@@ -49,26 +46,26 @@ import Footer from '../components/Footer.astro';
           <div>
             <form style="display: flex; flex-direction: column; gap: 1.5rem;">
               <div>
-                <label style="display: block; color: #C9A84C; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem;">Name</label>
-                <input type="text" placeholder="Your Name" style="width: 100%; padding: 0.75rem 1rem; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.2); border-radius: 6px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.2)'; this.style.boxShadow='none'" />
+                <label style="display: block; color: #C9A84C; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 1px;">Name</label>
+                <input type="text" placeholder="Your Name" style="width: 100%; padding: 1rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, transparent 100%); border: 1px solid rgba(201, 168, 76, 0.25); border-radius: 8px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'" />
               </div>
 
               <div>
-                <label style="display: block; color: #C9A84C; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem;">Company</label>
-                <input type="text" placeholder="Your Company" style="width: 100%; padding: 0.75rem 1rem; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.2); border-radius: 6px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.2)'; this.style.boxShadow='none'" />
+                <label style="display: block; color: #C9A84C; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 1px;">Company</label>
+                <input type="text" placeholder="Your Company" style="width: 100%; padding: 1rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, transparent 100%); border: 1px solid rgba(201, 168, 76, 0.25); border-radius: 8px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'" />
               </div>
 
               <div>
-                <label style="display: block; color: #C9A84C; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem;">Email</label>
-                <input type="email" placeholder="your@email.com" style="width: 100%; padding: 0.75rem 1rem; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.2); border-radius: 6px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.2)'; this.style.boxShadow='none'" />
+                <label style="display: block; color: #C9A84C; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 1px;">Email</label>
+                <input type="email" placeholder="your@email.com" style="width: 100%; padding: 1rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, transparent 100%); border: 1px solid rgba(201, 168, 76, 0.25); border-radius: 8px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'" />
               </div>
 
               <div>
-                <label style="display: block; color: #C9A84C; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem;">Message</label>
-                <textarea placeholder="Tell us about your project or inquiry..." style="width: 100%; padding: 0.75rem 1rem; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.2); border-radius: 6px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; min-height: 150px; resize: vertical; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.2)'; this.style.boxShadow='none'"></textarea>
+                <label style="display: block; color: #C9A84C; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 1px;">Message</label>
+                <textarea placeholder="Tell us about your project..." style="width: 100%; padding: 1rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, transparent 100%); border: 1px solid rgba(201, 168, 76, 0.25); border-radius: 8px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; min-height: 150px; resize: vertical; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'"></textarea>
               </div>
 
-              <button type="submit" style="padding: 1rem 2rem; background-color: #C9A84C; color: #0D0F14; font-weight: 600; border-radius: 6px; border: 2px solid #C9A84C; cursor: pointer; font-size: 0.95rem; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='#E0C074'; this.style.transform='translateY(-2px)'; this.style.boxShadow='0 4px 12px rgba(224, 192, 116, 0.3)'" onmouseout="this.style.backgroundColor='#C9A84C'; this.style.transform='translateY(0)'; this.style.boxShadow='none'">Send Message</button>
+              <button type="submit" style="padding: 1.1rem 2rem; background: linear-gradient(135deg, #C9A84C 0%, #E0C074 100%); color: #0D0F14; font-weight: 700; border-radius: 8px; border: none; cursor: pointer; font-size: 0.95rem; transition: all 0.3s ease; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 8px 24px rgba(201, 168, 76, 0.25);" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 32px rgba(201, 168, 76, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.25)'">Send Message</button>
             </form>
           </div>
         </div>
@@ -76,14 +73,19 @@ import Footer from '../components/Footer.astro';
     </section>
 
     <!-- CTA -->
-    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); padding-top: 4rem; padding-bottom: 4rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center; border-top: 1px solid rgba(201, 168, 76, 0.1);">
-      <div style="max-width: 56rem; margin: 0 auto;">
-        <p style="color: #B8BCC6; font-size: 1rem; line-height: 1.8;">
-          We typically respond to inquiries within 24 hours. Looking forward to connecting with you soon!
-        </p>
-      </div>
+    <section style="background: linear-gradient(135deg, #1A1D26 0%, #0D0F14 100%); padding-top: 4rem; padding-bottom: 4rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center; border-top: 1px solid rgba(201, 168, 76, 0.1);">
+      <p style="color: #B8BCC6; font-size: 1rem; line-height: 1.8; font-weight: 300;">
+        We typically respond within 24 hours. Looking forward to connecting with you.
+      </p>
     </section>
   </main>
 
   <Footer />
+
+  <style>
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-40px); }
+    }
+  </style>
 </Layout>

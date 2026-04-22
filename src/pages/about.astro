@@ -8,81 +8,97 @@ import Footer from '../components/Footer.astro';
   <Navbar />
   <main>
     <!-- Hero -->
-    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); min-height: 70vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
-      <div style="max-width: 56rem; margin: 0 auto; text-align: center;">
+    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); min-height: 70vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; position: relative; overflow: hidden;">
+      <div style="position: absolute; top: -40%; right: -20%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(201, 168, 76, 0.1) 0%, transparent 70%); border-radius: 50%; animation: float 25s ease-in-out infinite;"></div>
+      
+      <div style="max-width: 56rem; margin: 0 auto; text-align: center; position: relative; z-index: 1;">
+        <p style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem;">Our Story</p>
         <h1 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1.5rem; font-weight: bold;">About XPRTS</h1>
-        <p style="color: #B8BCC6; font-size: 1.1rem;">Trusted by leading organizations across federal, commercial, and international markets since our founding.</p>
+        <p style="color: #B8BCC6; font-size: 1.1rem; font-weight: 300;">Trusted by leading organizations since our founding.</p>
       </div>
     </section>
 
-    <!-- Story -->
-    <section style="background-color: #0D0F14; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+    <!-- Story Section -->
+    <section style="background-color: #0D0F14; padding-top: 6rem; padding-bottom: 6rem; padding-left: 1.5rem; padding-right: 1.5rem;">
       <div style="max-width: 72rem; margin: 0 auto;">
-        <div style="text-align: center; margin-bottom: 3rem;">
-          <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1rem; font-weight: bold;">Our Story</h2>
-          <p style="color: #C9A84C; font-size: 0.9rem; font-weight: bold; letter-spacing: 1px; text-transform: uppercase;">Built on Expertise & Trust</p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+          <div>
+            <p style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem;">Built on Foundation</p>
+            <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1.5rem; font-weight: bold;">Expertise & Trust</h2>
+            <p style="color: #B8BCC6; font-size: 1.05rem; line-height: 1.9; margin-bottom: 1.5rem; font-weight: 300;">
+              XPRTS was founded on a principle that would guide every decision: successful organizations are built on deep understanding, rigorous assessment, and thoughtful execution.
+            </p>
+            <p style="color: #B8BCC6; font-size: 1.05rem; line-height: 1.9; font-weight: 300;">
+              Our team brings decades of combined experience delivering strategic solutions across federal contracting, commercial enterprises, and international markets. We've transformed rough estimates into polished proposals that win business.
+            </p>
+          </div>
+          <div style="padding: 3rem; border-radius: 16px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.1) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); backdrop-filter: blur(10px);">
+            <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1.5rem; font-weight: bold;">Why We Exist</h3>
+            <ul style="list-style: none; padding: 0;">
+              <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative; color: #B8BCC6;">
+                <span style="position: absolute; left: 0; color: #C9A84C; font-weight: bold;">✓</span>
+                To deliver honest, strategic counsel
+              </li>
+              <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative; color: #B8BCC6;">
+                <span style="position: absolute; left: 0; color: #C9A84C; font-weight: bold;">✓</span>
+                To drive measurable business growth
+              </li>
+              <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative; color: #B8BCC6;">
+                <span style="position: absolute; left: 0; color: #C9A84C; font-weight: bold;">✓</span>
+                To transform proposals into wins
+              </li>
+              <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative; color: #B8BCC6;">
+                <span style="position: absolute; left: 0; color: #C9A84C; font-weight: bold;">✓</span>
+                To be true partners in success
+              </li>
+            </ul>
+          </div>
         </div>
-        <p style="color: #B8BCC6; font-size: 1.05rem; line-height: 1.8; max-width: 700px; margin: 0 auto;">
-          XPRTS was founded on a simple principle: successful organizations are built on understanding, assessment, and thoughtful execution. Our team brings decades of combined experience delivering strategic solutions that drive real business growth. We've worked with defense contractors, federal agencies, and commercial enterprises to transform rough estimates into polished, comprehensive proposals that win business.
-        </p>
       </div>
     </section>
 
     <!-- Values -->
-    <section style="background-color: #1A1D26; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; border-top: 1px solid rgba(201, 168, 76, 0.1); border-bottom: 1px solid rgba(201, 168, 76, 0.1);">
+    <section style="background: linear-gradient(135deg, #1A1D26 0%, #0D0F14 100%); padding-top: 6rem; padding-bottom: 6rem; padding-left: 1.5rem; padding-right: 1.5rem; border-top: 1px solid rgba(201, 168, 76, 0.1);">
       <div style="max-width: 72rem; margin: 0 auto;">
-        <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 3rem; font-weight: bold; text-align: center;">Our Values</h2>
-        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem;">
-          <div style="padding: 2rem; border-radius: 8px; background-color: rgba(201, 168, 76, 0.05); border: 1px solid rgba(201, 168, 76, 0.2);">
-            <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Honesty</h3>
-            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">We believe in transparent communication and honest assessment of challenges and opportunities.</p>
+        <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.75rem; margin-bottom: 4rem; font-weight: bold; text-align: center;">Core Values</h2>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem;">
+          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.12) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); text-align: center; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-12px)'; this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎯</div>
+            <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 0.75rem; font-weight: bold;">Honesty</h3>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">Transparent communication and honest assessment guide every engagement.</p>
           </div>
-          <div style="padding: 2rem; border-radius: 8px; background-color: rgba(201, 168, 76, 0.05); border: 1px solid rgba(201, 168, 76, 0.2);">
-            <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Integrity</h3>
-            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">Our commitment to excellence and ethical practices guides every project and client relationship.</p>
+          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.12) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); text-align: center; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-12px)'; this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">⭐</div>
+            <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 0.75rem; font-weight: bold;">Integrity</h3>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">Ethical practices and commitment to excellence in every project.</p>
           </div>
-          <div style="padding: 2rem; border-radius: 8px; background-color: rgba(201, 168, 76, 0.05); border: 1px solid rgba(201, 168, 76, 0.2);">
-            <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Impact</h3>
-            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">We measure success by the real, measurable results we deliver for our clients.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Commitment -->
-    <section style="background-color: #0D0F14; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
-      <div style="max-width: 72rem; margin: 0 auto;">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
-          <div>
-            <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.25rem; margin-bottom: 1.5rem; font-weight: bold;">Our Commitment</h2>
-            <p style="color: #B8BCC6; font-size: 1rem; line-height: 1.8; margin-bottom: 1rem;">
-              We are committed to being more than consultants—we are partners in your growth. Whether you need proposal support, pricing strategy development, or guidance on foreign market entry, we bring the same dedication, expertise, and attention to detail to every engagement.
-            </p>
-            <p style="color: #B8BCC6; font-size: 1rem; line-height: 1.8;">
-              Our goal is simple: help you achieve your strategic objectives with confidence and clarity.
-            </p>
-          </div>
-          <div style="padding: 2rem; border-radius: 8px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.1) 0%, rgba(201, 168, 76, 0.05) 100%); border: 1px solid rgba(201, 168, 76, 0.2);">
-            <p style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: bold; font-style: italic; line-height: 1.8;">
-              "From crayon sketch to professional art—that's what we do. We transform your vision into polished, winning strategies."
-            </p>
-            <p style="color: #B8BCC6; font-size: 0.9rem; margin-top: 1rem;">— Director of Solutions, $1B Federal Contractor</p>
+          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.12) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); text-align: center; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-12px)'; this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">🚀</div>
+            <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 0.75rem; font-weight: bold;">Impact</h3>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">Measurable results and real business growth for our clients.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- CTA -->
-    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center;">
+    <section style="background: linear-gradient(135deg, #C9A84C 0%, #E0C074 100%); padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center;">
       <div style="max-width: 56rem; margin: 0 auto;">
-        <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1.5rem; font-weight: bold;">Let's Work Together</h2>
-        <p style="color: #B8BCC6; font-size: 1.05rem; margin-bottom: 2rem; line-height: 1.8;">
-          Ready to discuss how XPRTS can support your strategic goals?
+        <h2 style="color: #0D0F14; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1.5rem; font-weight: bold;">Ready to Partner with XPRTS?</h2>
+        <p style="color: rgba(13, 15, 20, 0.85); font-size: 1.05rem; margin-bottom: 2rem;">
+          Let's discuss your strategic objectives and how we can drive growth.
         </p>
-        <a href="/contact" style="display: inline-block; padding: 1rem 2.5rem; background-color: #C9A84C; color: #0D0F14; font-weight: 600; border-radius: 6px; text-decoration: none; font-size: 0.95rem;">Schedule a Consultation</a>
+        <a href="/contact" style="display: inline-block; padding: 1rem 2.5rem; background-color: #0D0F14; color: #E0C074; font-weight: 700; border-radius: 8px; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 32px rgba(0, 0, 0, 0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">Get Started</a>
       </div>
     </section>
   </main>
 
   <Footer />
+
+  <style>
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-40px); }
+    }
+  </style>
 </Layout>

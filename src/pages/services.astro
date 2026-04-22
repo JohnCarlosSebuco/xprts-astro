@@ -8,90 +8,94 @@ import Footer from '../components/Footer.astro';
   <Navbar />
   <main>
     <!-- Hero -->
-    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); min-height: 70vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
-      <div style="max-width: 56rem; margin: 0 auto; text-align: center;">
-        <h1 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1.5rem; font-weight: bold;">Our Services</h1>
-        <p style="color: #B8BCC6; font-size: 1.1rem;">Strategic solutions tailored to your unique business challenges and opportunities.</p>
+    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); min-height: 70vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; position: relative; overflow: hidden;">
+      <div style="position: absolute; top: -40%; left: -10%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(201, 168, 76, 0.1) 0%, transparent 70%); border-radius: 50%; animation: float 25s ease-in-out infinite;"></div>
+      
+      <div style="max-width: 56rem; margin: 0 auto; text-align: center; position: relative; z-index: 1;">
+        <p style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem;">What We Offer</p>
+        <h1 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1.5rem; font-weight: bold;">Strategic Services</h1>
+        <p style="color: #B8BCC6; font-size: 1.1rem; font-weight: 300;">Tailored solutions designed to drive growth and success.</p>
       </div>
     </section>
 
     <!-- Services Grid -->
-    <section style="background-color: #0D0F14; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+    <section style="background-color: #0D0F14; padding-top: 6rem; padding-bottom: 6rem; padding-left: 1.5rem; padding-right: 1.5rem;">
       <div style="max-width: 72rem; margin: 0 auto;">
-        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-bottom: 4rem;">
-          <div style="padding: 2.5rem; border-radius: 8px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'; this.style.transform='translateY(-4px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem;">
+          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
             <div style="font-size: 2.5rem; margin-bottom: 1rem;">📋</div>
-            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Proposal Support</h3>
-            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">Transform rough estimates and sketches into polished, comprehensive proposals that win business. We handle everything from content development to formatting and submission.</p>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 0.75rem; font-weight: bold;">Proposal Support</h3>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.7;">Transform sketches into winning proposals. We handle content, formatting, and strategic messaging.</p>
           </div>
 
-          <div style="padding: 2.5rem; border-radius: 8px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'; this.style.transform='translateY(-4px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
+          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
             <div style="font-size: 2.5rem; margin-bottom: 1rem;">💰</div>
-            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Pricing Strategy</h3>
-            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">Develop competitive pricing strategies that maximize margins while remaining attractive to clients. Our expertise spans federal pricing rules, commercial markets, and international considerations.</p>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 0.75rem; font-weight: bold;">Pricing Strategy</h3>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.7;">Develop competitive pricing across federal, commercial, and international markets.</p>
           </div>
 
-          <div style="padding: 2.5rem; border-radius: 8px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'; this.style.transform='translateY(-4px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
+          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
             <div style="font-size: 2.5rem; margin-bottom: 1rem;">🌍</div>
-            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Foreign Market Entry</h3>
-            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">Navigate the complexities of entering new markets. We provide strategic guidance on market assessment, entry strategies, and operational planning.</p>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 0.75rem; font-weight: bold;">Foreign Market Entry</h3>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.7;">Navigate new markets with strategic planning and operational guidance.</p>
           </div>
 
-          <div style="padding: 2.5rem; border-radius: 8px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'; this.style.transform='translateY(-4px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
+          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
             <div style="font-size: 2.5rem; margin-bottom: 1rem;">📊</div>
-            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Business Development</h3>
-            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">Identify new opportunities, develop growth strategies, and execute business development initiatives that expand your market presence.</p>
-          </div>
-
-          <div style="padding: 2.5rem; border-radius: 8px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'; this.style.transform='translateY(-4px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
-            <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎯</div>
-            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Project Management</h3>
-            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">Manage complex projects from conception to completion with precision, ensuring timely delivery and stakeholder satisfaction.</p>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 0.75rem; font-weight: bold;">Business Development</h3>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.7;">Identify opportunities and execute growth strategies that expand market presence.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Process -->
-    <section style="background-color: #1A1D26; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; border-top: 1px solid rgba(201, 168, 76, 0.1);">
+    <section style="background: linear-gradient(135deg, #1A1D26 0%, #0D0F14 100%); padding-top: 6rem; padding-bottom: 6rem; padding-left: 1.5rem; padding-right: 1.5rem; border-top: 1px solid rgba(201, 168, 76, 0.1);">
       <div style="max-width: 72rem; margin: 0 auto;">
-        <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 3rem; font-weight: bold; text-align: center;">Our Process</h2>
+        <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.75rem; margin-bottom: 4rem; font-weight: bold; text-align: center;">Our Proven Process</h2>
         <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem;">
-          <div style="text-align: center;">
-            <div style="width: 60px; height: 60px; background-color: #C9A84C; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.5rem; margin: 0 auto 1rem;">1</div>
-            <h4 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 0.5rem;">Discover</h4>
-            <p style="color: #B8BCC6; font-size: 0.9rem;">We listen and learn about your business, goals, and challenges.</p>
+          <div style="text-align: center; position: relative;">
+            <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #C9A84C, #E0C074); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.75rem; margin: 0 auto 1.5rem; box-shadow: 0 8px 24px rgba(201, 168, 76, 0.2);">1</div>
+            <h4 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 0.5rem; font-weight: bold;">Discover</h4>
+            <p style="color: #B8BCC6; font-size: 0.9rem;">Listen and understand your needs</p>
           </div>
           <div style="text-align: center;">
-            <div style="width: 60px; height: 60px; background-color: #C9A84C; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.5rem; margin: 0 auto 1rem;">2</div>
-            <h4 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 0.5rem;">Analyze</h4>
-            <p style="color: #B8BCC6; font-size: 0.9rem;">We assess opportunities and develop strategic recommendations.</p>
+            <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #C9A84C, #E0C074); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.75rem; margin: 0 auto 1.5rem; box-shadow: 0 8px 24px rgba(201, 168, 76, 0.2);">2</div>
+            <h4 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 0.5rem; font-weight: bold;">Analyze</h4>
+            <p style="color: #B8BCC6; font-size: 0.9rem;">Assess opportunities thoroughly</p>
           </div>
           <div style="text-align: center;">
-            <div style="width: 60px; height: 60px; background-color: #C9A84C; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.5rem; margin: 0 auto 1rem;">3</div>
-            <h4 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 0.5rem;">Create</h4>
-            <p style="color: #B8BCC6; font-size: 0.9rem;">We develop tailored solutions and deliverables for your needs.</p>
+            <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #C9A84C, #E0C074); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.75rem; margin: 0 auto 1.5rem; box-shadow: 0 8px 24px rgba(201, 168, 76, 0.2);">3</div>
+            <h4 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 0.5rem; font-weight: bold;">Create</h4>
+            <p style="color: #B8BCC6; font-size: 0.9rem;">Develop tailored solutions</p>
           </div>
           <div style="text-align: center;">
-            <div style="width: 60px; height: 60px; background-color: #C9A84C; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.5rem; margin: 0 auto 1rem;">4</div>
-            <h4 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 0.5rem;">Deliver</h4>
-            <p style="color: #B8BCC6; font-size: 0.9rem;">We execute and support implementation of our recommendations.</p>
+            <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #C9A84C, #E0C074); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.75rem; margin: 0 auto 1.5rem; box-shadow: 0 8px 24px rgba(201, 168, 76, 0.2);">4</div>
+            <h4 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 0.5rem; font-weight: bold;">Deliver</h3>
+            <p style="color: #B8BCC6; font-size: 0.9rem;">Execute and measure impact</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- CTA -->
-    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center;">
+    <section style="background: linear-gradient(135deg, #C9A84C 0%, #E0C074 100%); padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center;">
       <div style="max-width: 56rem; margin: 0 auto;">
-        <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1.5rem; font-weight: bold;">Ready to Get Started?</h2>
-        <p style="color: #B8BCC6; font-size: 1.05rem; margin-bottom: 2rem; line-height: 1.8;">
-          Let's discuss which services are right for your organization.
+        <h2 style="color: #0D0F14; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1.5rem; font-weight: bold;">Let's Get Started</h2>
+        <p style="color: rgba(13, 15, 20, 0.85); font-size: 1.05rem; margin-bottom: 2rem;">
+          Discuss which services align with your goals.
         </p>
-        <a href="/contact" style="display: inline-block; padding: 1rem 2.5rem; background-color: #C9A84C; color: #0D0F14; font-weight: 600; border-radius: 6px; text-decoration: none; font-size: 0.95rem;">Contact Us Today</a>
+        <a href="/contact" style="display: inline-block; padding: 1rem 2.5rem; background-color: #0D0F14; color: #E0C074; font-weight: 700; border-radius: 8px; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 32px rgba(0, 0, 0, 0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">Contact Us</a>
       </div>
     </section>
   </main>
 
   <Footer />
+
+  <style>
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-40px); }
+    }
+  </style>
 </Layout>

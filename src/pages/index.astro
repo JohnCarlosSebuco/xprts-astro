@@ -7,135 +7,148 @@ import Footer from '../components/Footer.astro';
 <Layout title="XPRTS — Strategic Solutions for Growth">
   <Navbar />
   <main>
-    <!-- Hero with Animated Background -->
-    <section style="position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; overflow: hidden; background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 50%, #0D0F14 100%);">
-      <!-- Animated gradient orbs -->
-      <div style="position: absolute; top: -40%; right: -20%; width: 800px; height: 800px; background: radial-gradient(circle, rgba(201, 168, 76, 0.15) 0%, transparent 70%); border-radius: 50%; animation: float 25s ease-in-out infinite; pointer-events: none;"></div>
-      <div style="position: absolute; bottom: -30%; left: -10%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(201, 168, 76, 0.1) 0%, transparent 70%); border-radius: 50%; animation: float 30s ease-in-out infinite reverse; pointer-events: none;"></div>
-      <div style="position: absolute; top: 50%; left: 10%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(201, 168, 76, 0.08) 0%, transparent 70%); border-radius: 50%; animation: float 20s ease-in-out infinite; pointer-events: none;"></div>
-      
-      <div style="max-width: 64rem; margin: 0 auto; text-align: center; position: relative; z-index: 1;">
-        <p style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1.5rem; opacity: 0; animation: slideUp 0.8s ease 0.2s forwards;">Strategic Business Solutions</p>
-        <h1 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 4.5rem; margin-bottom: 1.5rem; font-weight: bold; line-height: 1.1; opacity: 0; animation: slideUp 0.8s ease 0.4s forwards; background: linear-gradient(135deg, #FFFFFF 0%, #E0C074 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Targeted Solutions for Growth</h1>
-        <p style="color: #B8BCC6; font-size: 1.35rem; margin-bottom: 2.5rem; line-height: 1.8; font-weight: 300; opacity: 0; animation: slideUp 0.8s ease 0.6s forwards; max-width: 700px; margin-left: auto; margin-right: auto;">
+    <!-- Hero Section with Parallax -->
+    <section style="position: relative; min-height: 120vh; display: flex; align-items: center; justify-content: center; padding: 8rem 1.5rem 5rem; overflow: hidden; background: #0D0F14;">
+      <!-- Parallax Background Layers -->
+      <div class="parallax-bg" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; z-index: 0;">
+        <div style="position: absolute; top: -50%; right: -15%; width: 800px; height: 800px; background: radial-gradient(circle, rgba(201, 168, 76, 0.2) 0%, transparent 70%); border-radius: 50%; filter: blur(50px);"></div>
+        <div style="position: absolute; bottom: -40%; left: -10%; width: 700px; height: 700px; background: radial-gradient(circle, rgba(201, 168, 76, 0.15) 0%, transparent 70%); border-radius: 50%; filter: blur(50px);"></div>
+      </div>
+
+      <div style="max-width: 68rem; margin: 0 auto; text-align: center; position: relative; z-index: 1;">
+        <p class="hero-label" style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1.5rem; opacity: 0;">Strategic Business Solutions</p>
+        
+        <h1 class="hero-title" style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 5.5rem; margin-bottom: 1.5rem; font-weight: bold; line-height: 1.1; opacity: 0; background: linear-gradient(135deg, #FFFFFF 0%, #E0C074 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+          Targeted Solutions for Growth
+        </h1>
+
+        <p class="hero-subtitle" style="color: #B8BCC6; font-size: 1.4rem; margin-bottom: 2.5rem; line-height: 1.8; font-weight: 300; opacity: 0; max-width: 700px; margin-left: auto; margin-right: auto;">
           Transform rough estimates into polished proposals. Strategic expertise that drives measurable business growth.
         </p>
-        <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; opacity: 0; animation: slideUp 0.8s ease 0.8s forwards;">
-          <a href="#mission" style="display: inline-block; padding: 1.1rem 2.8rem; background: linear-gradient(135deg, #C9A84C 0%, #E0C074 100%); color: #0D0F14; font-weight: 700; border-radius: 8px; text-decoration: none; font-size: 1rem; transition: all 0.3s ease; border: 2px solid transparent; box-shadow: 0 8px 24px rgba(201, 168, 76, 0.25); text-transform: uppercase; letter-spacing: 1px;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 32px rgba(201, 168, 76, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.25)'">Explore Services</a>
-          <a href="/contact" style="display: inline-block; padding: 1.1rem 2.8rem; background-color: transparent; color: #C9A84C; font-weight: 700; border-radius: 8px; text-decoration: none; font-size: 1rem; transition: all 0.3s ease; border: 2px solid #C9A84C; text-transform: uppercase; letter-spacing: 1px;" onmouseover="this.style.backgroundColor='rgba(201, 168, 76, 0.1)'; this.style.transform='translateY(-4px)'" onmouseout="this.style.backgroundColor='transparent'; this.style.transform='translateY(0)'">Let's Talk</a>
+
+        <div class="hero-buttons" style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; opacity: 0;">
+          <a href="#mission" style="display: inline-block; padding: 1.1rem 2.8rem; background: linear-gradient(135deg, #C9A84C 0%, #E0C074 100%); color: #0D0F14; font-weight: 700; border-radius: 8px; text-decoration: none; font-size: 1rem; transition: all 0.3s ease; border: 2px solid transparent; box-shadow: 0 8px 24px rgba(201, 168, 76, 0.25); text-transform: uppercase; letter-spacing: 1px;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 16px 40px rgba(201, 168, 76, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.25)'">Explore Services</a>
+          <a href="/contact" style="display: inline-block; padding: 1.1rem 2.8rem; background-color: transparent; color: #C9A84C; font-weight: 700; border-radius: 8px; text-decoration: none; font-size: 1rem; transition: all 0.3s ease; border: 2px solid #C9A84C; text-transform: uppercase; letter-spacing: 1px;" onmouseover="this.style.backgroundColor='rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-4px)'" onmouseout="this.style.backgroundColor='transparent'; this.style.transform='translateY(0)'">Let's Talk</a>
         </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" style="position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); opacity: 0.6; animation: bounce 2s infinite;">
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15 22L8 15M15 22L22 15M15 22V8" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
       </div>
     </section>
 
-    <!-- Trust Strip -->
-    <section style="background: linear-gradient(90deg, rgba(201, 168, 76, 0.05) 0%, rgba(201, 168, 76, 0.02) 100%); padding: 2rem 1.5rem; border-top: 1px solid rgba(201, 168, 76, 0.1); border-bottom: 1px solid rgba(201, 168, 76, 0.1);">
+    <!-- Stats Section with Counter Animation -->
+    <section style="background: linear-gradient(90deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); padding: 3rem 1.5rem; border-top: 1px solid rgba(201, 168, 76, 0.1); border-bottom: 1px solid rgba(201, 168, 76, 0.1);">
       <div style="max-width: 72rem; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; text-align: center;">
-        <div>
-          <div style="font-size: 2.5rem; font-weight: 900; color: #C9A84C; margin-bottom: 0.5rem; font-family: 'Playfair Display', serif;" class="counter">25</div>
+        <div class="stat-item">
+          <div class="stat-number" style="font-size: 2.75rem; font-weight: 900; color: #C9A84C; margin-bottom: 0.5rem; font-family: 'Playfair Display', serif;">0</div>
           <p style="color: #B8BCC6; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Years Active</p>
         </div>
-        <div>
-          <div style="font-size: 2.5rem; font-weight: 900; color: #C9A84C; margin-bottom: 0.5rem; font-family: 'Playfair Display', serif;" class="counter">100</div>
+        <div class="stat-item">
+          <div class="stat-number" style="font-size: 2.75rem; font-weight: 900; color: #C9A84C; margin-bottom: 0.5rem; font-family: 'Playfair Display', serif;">0</div>
           <p style="color: #B8BCC6; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">+ Projects</p>
         </div>
-        <div>
-          <div style="font-size: 2.5rem; font-weight: 900; color: #C9A84C; margin-bottom: 0.5rem; font-family: 'Playfair Display', serif;">$B+</div>
+        <div class="stat-item">
+          <div style="font-size: 2.75rem; font-weight: 900; color: #C9A84C; margin-bottom: 0.5rem; font-family: 'Playfair Display', serif;">$B+</div>
           <p style="color: #B8BCC6; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Client Impact</p>
         </div>
-        <div>
-          <div style="font-size: 2.5rem; font-weight: 900; color: #C9A84C; margin-bottom: 0.5rem; font-family: 'Playfair Display', serif;">98%</div>
-          <p style="color: #B8BCC6; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Retention</p>
+        <div class="stat-item">
+          <div class="stat-number" style="font-size: 2.75rem; font-weight: 900; color: #C9A84C; margin-bottom: 0.5rem; font-family: 'Playfair Display', serif;">0</div>
+          <p style="color: #B8BCC6; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">% Retention</p>
         </div>
       </div>
     </section>
 
-    <!-- Mission Process -->
-    <section id="mission" style="background-color: #0D0F14; padding-top: 7rem; padding-bottom: 7rem; padding-left: 1.5rem; padding-right: 1.5rem; position: relative; overflow: hidden;">
+    <!-- Mission Section with Scroll Animation -->
+    <section id="mission" style="background-color: #0D0F14; padding-top: 8rem; padding-bottom: 8rem; padding-left: 1.5rem; padding-right: 1.5rem; position: relative;">
       <div style="max-width: 72rem; margin: 0 auto;">
-        <div style="text-align: center; margin-bottom: 5rem;">
-          <p style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem;">Our Proven Framework</p>
-          <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1rem; font-weight: bold;">Understand. Assess. Develop. Implement.</h2>
-          <p style="color: #B8BCC6; font-size: 1.1rem; font-weight: 300;">A strategic methodology that delivers consistent results</p>
+        <div style="text-align: center; margin-bottom: 6rem;">
+          <p class="section-label" style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem; opacity: 0;">Our Framework</p>
+          <h2 class="section-title" style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1rem; font-weight: bold; opacity: 0;">Understand. Assess. Develop. Implement.</h2>
+          <p class="section-desc" style="color: #B8BCC6; font-size: 1.1rem; font-weight: 300; opacity: 0;">A proven methodology that delivers consistent results</p>
         </div>
 
         <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;">
-          <div style="padding: 2.5rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border-right: 1px solid rgba(201, 168, 76, 0.1); border-bottom: 2px solid rgba(201, 168, 76, 0.2); position: relative; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='rgba(201, 168, 76, 0.12)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.backgroundColor='rgba(201, 168, 76, 0.08)'; this.style.transform='translateY(0)'">
+          <div class="mission-card" style="padding: 2.5rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border-right: 1px solid rgba(201, 168, 76, 0.1); border-bottom: 2px solid rgba(201, 168, 76, 0.2); position: relative; transition: all 0.3s ease; opacity: 0;" onmouseover="this.style.backgroundColor='rgba(201, 168, 76, 0.12)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.backgroundColor='rgba(201, 168, 76, 0.08)'; this.style.transform='translateY(0)'">
             <div style="width: 56px; height: 56px; background: linear-gradient(135deg, #C9A84C, #E0C074); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 8px 16px rgba(201, 168, 76, 0.2);">01</div>
             <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 0.75rem; font-weight: bold;">Understand</h3>
-            <p style="color: #B8BCC6; font-size: 0.9rem; line-height: 1.6;">Deep dive into your business objectives and challenges</p>
+            <p style="color: #B8BCC6; font-size: 0.9rem; line-height: 1.6;">Deep dive into your business objectives</p>
           </div>
 
-          <div style="padding: 2.5rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border-right: 1px solid rgba(201, 168, 76, 0.1); border-bottom: 2px solid rgba(201, 168, 76, 0.2); position: relative; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='rgba(201, 168, 76, 0.12)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.backgroundColor='rgba(201, 168, 76, 0.08)'; this.style.transform='translateY(0)'">
+          <div class="mission-card" style="padding: 2.5rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border-right: 1px solid rgba(201, 168, 76, 0.1); border-bottom: 2px solid rgba(201, 168, 76, 0.2); position: relative; transition: all 0.3s ease; opacity: 0;" onmouseover="this.style.backgroundColor='rgba(201, 168, 76, 0.12)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.backgroundColor='rgba(201, 168, 76, 0.08)'; this.style.transform='translateY(0)'">
             <div style="width: 56px; height: 56px; background: linear-gradient(135deg, #C9A84C, #E0C074); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 8px 16px rgba(201, 168, 76, 0.2);">02</div>
             <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 0.75rem; font-weight: bold;">Assess</h3>
-            <p style="color: #B8BCC6; font-size: 0.9rem; line-height: 1.6;">Identify opportunities and competitive positioning</p>
+            <p style="color: #B8BCC6; font-size: 0.9rem; line-height: 1.6;">Identify opportunities and positioning</p>
           </div>
 
-          <div style="padding: 2.5rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border-right: 1px solid rgba(201, 168, 76, 0.1); border-bottom: 2px solid rgba(201, 168, 76, 0.2); position: relative; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='rgba(201, 168, 76, 0.12)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.backgroundColor='rgba(201, 168, 76, 0.08)'; this.style.transform='translateY(0)'">
+          <div class="mission-card" style="padding: 2.5rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border-right: 1px solid rgba(201, 168, 76, 0.1); border-bottom: 2px solid rgba(201, 168, 76, 0.2); position: relative; transition: all 0.3s ease; opacity: 0;" onmouseover="this.style.backgroundColor='rgba(201, 168, 76, 0.12)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.backgroundColor='rgba(201, 168, 76, 0.08)'; this.style.transform='translateY(0)'">
             <div style="width: 56px; height: 56px; background: linear-gradient(135deg, #C9A84C, #E0C074); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 8px 16px rgba(201, 168, 76, 0.2);">03</div>
             <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 0.75rem; font-weight: bold;">Develop</h3>
-            <p style="color: #B8BCC6; font-size: 0.9rem; line-height: 1.6;">Craft targeted, winning strategies and solutions</p>
+            <p style="color: #B8BCC6; font-size: 0.9rem; line-height: 1.6;">Craft targeted winning strategies</p>
           </div>
 
-          <div style="padding: 2.5rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border-bottom: 2px solid rgba(201, 168, 76, 0.2); position: relative; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='rgba(201, 168, 76, 0.12)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.backgroundColor='rgba(201, 168, 76, 0.08)'; this.style.transform='translateY(0)'">
+          <div class="mission-card" style="padding: 2.5rem; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border-bottom: 2px solid rgba(201, 168, 76, 0.2); position: relative; transition: all 0.3s ease; opacity: 0;" onmouseover="this.style.backgroundColor='rgba(201, 168, 76, 0.12)'; this.style.transform='translateY(-8px)'" onmouseout="this.style.backgroundColor='rgba(201, 168, 76, 0.08)'; this.style.transform='translateY(0)'">
             <div style="width: 56px; height: 56px; background: linear-gradient(135deg, #C9A84C, #E0C074); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #0D0F14; font-weight: bold; font-size: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 8px 16px rgba(201, 168, 76, 0.2);">04</div>
             <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 0.75rem; font-weight: bold;">Implement</h3>
-            <p style="color: #B8BCC6; font-size: 0.9rem; line-height: 1.6;">Execute with precision and measure impact</p>
+            <p style="color: #B8BCC6; font-size: 0.9rem; line-height: 1.6;">Execute with precision and impact</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Why Choose -->
-    <section style="background: linear-gradient(135deg, #1A1D26 0%, #0D0F14 100%); padding-top: 7rem; padding-bottom: 7rem; padding-left: 1.5rem; padding-right: 1.5rem; border-top: 1px solid rgba(201, 168, 76, 0.1);">
+    <!-- Why Choose with Staggered Animation -->
+    <section style="background: linear-gradient(135deg, #1A1D26 0%, #0D0F14 100%); padding-top: 8rem; padding-bottom: 8rem; padding-left: 1.5rem; padding-right: 1.5rem; border-top: 1px solid rgba(201, 168, 76, 0.1);">
       <div style="max-width: 72rem; margin: 0 auto;">
-        <div style="text-align: center; margin-bottom: 4rem;">
-          <p style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem;">Why XPRTS</p>
-          <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1rem; font-weight: bold;">The Clear Difference</h2>
+        <div style="text-align: center; margin-bottom: 5rem;">
+          <p class="section-label" style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem; opacity: 0;">Why XPRTS</p>
+          <h2 class="section-title" style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1rem; font-weight: bold; opacity: 0;">The Clear Difference</h2>
         </div>
 
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem;">
-          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); backdrop-filter: blur(10px); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); position: relative; overflow: hidden;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-12px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
-            <div style="position: absolute; top: -40px; right: -40px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(201, 168, 76, 0.2) 0%, transparent 70%); border-radius: 50%; transition: all 0.3s ease;"></div>
+          <div class="feature-card" style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); backdrop-filter: blur(10px); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); position: relative; overflow: hidden; opacity: 0;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-12px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
+            <div style="position: absolute; top: -40px; right: -40px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(201, 168, 76, 0.2) 0%, transparent 70%); border-radius: 50%;"></div>
             <div style="font-size: 3rem; margin-bottom: 1rem; position: relative; z-index: 1;">💰</div>
             <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 0.75rem; font-weight: bold; position: relative; z-index: 1;">Cost-Effective</h3>
-            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.7; position: relative; z-index: 1;">Maximum ROI without inflated pricing. Smart investment for real results.</p>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.7; position: relative; z-index: 1;">Maximum ROI without inflated pricing.</p>
           </div>
 
-          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); backdrop-filter: blur(10px); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); position: relative; overflow: hidden;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-12px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
-            <div style="position: absolute; top: -40px; right: -40px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(201, 168, 76, 0.2) 0%, transparent 70%); border-radius: 50%; transition: all 0.3s ease;"></div>
+          <div class="feature-card" style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); backdrop-filter: blur(10px); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); position: relative; overflow: hidden; opacity: 0;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-12px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
+            <div style="position: absolute; top: -40px; right: -40px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(201, 168, 76, 0.2) 0%, transparent 70%); border-radius: 50%;"></div>
             <div style="font-size: 3rem; margin-bottom: 1rem; position: relative; z-index: 1;">👥</div>
             <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 0.75rem; font-weight: bold; position: relative; z-index: 1;">Seasoned Experts</h3>
-            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.7; position: relative; z-index: 1;">25+ years across federal, commercial, and international markets.</p>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.7; position: relative; z-index: 1;">25+ years across all markets.</p>
           </div>
 
-          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); backdrop-filter: blur(10px); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); position: relative; overflow: hidden;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-12px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
-            <div style="position: absolute; top: -40px; right: -40px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(201, 168, 76, 0.2) 0%, transparent 70%); border-radius: 50%; transition: all 0.3s ease;"></div>
+          <div class="feature-card" style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.25); backdrop-filter: blur(10px); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); position: relative; overflow: hidden; opacity: 0;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 20px 40px rgba(201, 168, 76, 0.15)'; this.style.transform='translateY(-12px)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.25)'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
+            <div style="position: absolute; top: -40px; right: -40px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(201, 168, 76, 0.2) 0%, transparent 70%); border-radius: 50%;"></div>
             <div style="font-size: 3rem; margin-bottom: 1rem; position: relative; z-index: 1;">⚡</div>
             <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 0.75rem; font-weight: bold; position: relative; z-index: 1;">Seamless Integration</h3>
-            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.7; position: relative; z-index: 1;">We embed with your team—virtual or onsite—with zero friction.</p>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.7; position: relative; z-index: 1;">We integrate seamlessly with your team.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Testimonials Premium -->
-    <section style="background-color: #0D0F14; padding-top: 7rem; padding-bottom: 7rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+    <!-- Testimonials with Slide Animation -->
+    <section style="background-color: #0D0F14; padding-top: 8rem; padding-bottom: 8rem; padding-left: 1.5rem; padding-right: 1.5rem;">
       <div style="max-width: 72rem; margin: 0 auto;">
-        <div style="text-align: center; margin-bottom: 4rem;">
-          <p style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem;">Client Success</p>
-          <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1rem; font-weight: bold;">Trusted by Leaders</h2>
+        <div style="text-align: center; margin-bottom: 5rem;">
+          <p class="section-label" style="color: #C9A84C; font-size: 0.95rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem; opacity: 0;">Client Success</p>
+          <h2 class="section-title" style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1rem; font-weight: bold; opacity: 0;">Trusted by Leaders</h2>
         </div>
 
         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem;">
-          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border: 2px solid rgba(201, 168, 76, 0.2); border-left: 4px solid #C9A84C; position: relative; overflow: hidden;">
+          <div class="testimonial-card" style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border: 2px solid rgba(201, 168, 76, 0.2); border-left: 4px solid #C9A84C; position: relative; overflow: hidden; opacity: 0; transition: all 0.3s ease;" onmouseover="this.style.transform='translateX(12px)'" onmouseout="this.style.transform='translateX(0)'">
             <div style="position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #C9A84C, transparent);"></div>
             <p style="color: #E0C074; font-size: 1.1rem; font-style: italic; font-weight: 300; margin-bottom: 1.5rem; line-height: 1.8;">"XPRTS has been our primary pricing support since 2015. Knowledgeable, strategic, and extraordinarily responsive."</p>
             <p style="color: #C9A84C; font-weight: 700; margin-bottom: 0.3rem; font-family: 'Playfair Display', serif;">Anonymous Client</p>
             <p style="color: #B8BCC6; font-size: 0.85rem;">Defense & Government Contractor</p>
           </div>
 
-          <div style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border: 2px solid rgba(201, 168, 76, 0.2); border-left: 4px solid #C9A84C; position: relative; overflow: hidden;">
+          <div class="testimonial-card" style="padding: 2.5rem; border-radius: 12px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, transparent 100%); border: 2px solid rgba(201, 168, 76, 0.2); border-left: 4px solid #C9A84C; position: relative; overflow: hidden; opacity: 0; transition: all 0.3s ease;" onmouseover="this.style.transform='translateX(12px)'" onmouseout="this.style.transform='translateX(0)'">
             <div style="position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #C9A84C, transparent);"></div>
             <p style="color: #E0C074; font-size: 1.1rem; font-style: italic; font-weight: 300; margin-bottom: 1.5rem; line-height: 1.8;">"She took our rough estimates and turned them into a polished, complete proposal. Her impact was turning our sketch into art."</p>
             <p style="color: #C9A84C; font-weight: 700; margin-bottom: 0.3rem; font-family: 'Playfair Display', serif;">Director of Solutions</p>
@@ -145,40 +158,190 @@ import Footer from '../components/Footer.astro';
       </div>
     </section>
 
-    <!-- Final CTA -->
-    <section style="background: linear-gradient(135deg, #C9A84C 0%, #E0C074 100%); padding-top: 7rem; padding-bottom: 7rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center; position: relative; overflow: hidden;">
-      <div style="position: absolute; top: -50%; left: -10%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(255, 255, 255, 0.2) 0%, transparent 70%); border-radius: 50%; pointer-events: none;"></div>
-      <div style="position: absolute; bottom: -30%; right: -20%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%); border-radius: 50%; pointer-events: none;"></div>
+    <!-- Final CTA with Parallax -->
+    <section style="background: linear-gradient(135deg, #C9A84C 0%, #E0C074 100%); padding-top: 8rem; padding-bottom: 8rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center; position: relative; overflow: hidden;">
+      <div class="parallax-bg" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0;">
+        <div style="position: absolute; top: -50%; left: -10%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(255, 255, 255, 0.2) 0%, transparent 70%); border-radius: 50%;"></div>
+        <div style="position: absolute; bottom: -30%; right: -20%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%); border-radius: 50%;"></div>
+      </div>
       
       <div style="max-width: 56rem; margin: 0 auto; position: relative; z-index: 1;">
-        <h2 style="color: #0D0F14; font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1.5rem; font-weight: bold;">Ready to Transform Your Strategy?</h2>
-        <p style="color: rgba(13, 15, 20, 0.85); font-size: 1.1rem; margin-bottom: 2.5rem; line-height: 1.8; font-weight: 300;">
-          Let's discuss how XPRTS can deliver targeted solutions that drive measurable growth.
+        <h2 class="cta-title" style="color: #0D0F14; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1.5rem; font-weight: bold; opacity: 0;">Ready to Transform?</h2>
+        <p class="cta-subtitle" style="color: rgba(13, 15, 20, 0.85); font-size: 1.15rem; margin-bottom: 2.5rem; line-height: 1.8; font-weight: 300; opacity: 0;">
+          Let's discuss how XPRTS can drive measurable growth for your organization.
         </p>
-        <a href="/contact" style="display: inline-block; padding: 1.25rem 3rem; background-color: #0D0F14; color: #E0C074; font-weight: 700; border-radius: 8px; text-decoration: none; font-size: 1rem; transition: all 0.3s ease; border: 2px solid transparent; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);" onmouseover="this.style.backgroundColor='rgba(13, 15, 20, 0.9)'; this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 32px rgba(0, 0, 0, 0.3)'" onmouseout="this.style.backgroundColor='#0D0F14'; this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 24px rgba(0, 0, 0, 0.2)'">Schedule Consultation</a>
+        <a href="/contact" class="cta-button" style="display: inline-block; padding: 1.3rem 3.2rem; background-color: #0D0F14; color: #E0C074; font-weight: 700; border-radius: 8px; text-decoration: none; font-size: 1rem; transition: all 0.3s ease; border: 2px solid transparent; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2); opacity: 0;" onmouseover="this.style.backgroundColor='rgba(13, 15, 20, 0.9)'; this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 32px rgba(0, 0, 0, 0.3)'" onmouseout="this.style.backgroundColor='#0D0F14'; this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 24px rgba(0, 0, 0, 0.2)'">Schedule Consultation</a>
       </div>
     </section>
   </main>
 
   <Footer />
 
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Hero animations
+    gsap.timeline()
+      .to('.hero-label', { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out' }, 0.2)
+      .to('.hero-title', { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out' }, 0.4)
+      .to('.hero-subtitle', { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out' }, 0.6)
+      .to('.hero-buttons', { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out' }, 0.8);
+
+    // Parallax effect on scroll
+    gsap.to('.parallax-bg', {
+      yPercent: 30,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: 'main',
+        scrub: 1,
+      }
+    });
+
+    // Counter animation
+    const counterElements = document.querySelectorAll('.stat-number');
+    counterElements.forEach((element, i) => {
+      if (element.textContent.includes('0')) {
+        const target = i === 0 ? 25 : i === 1 ? 100 : 98;
+        gsap.to(element, {
+          textContent: target,
+          duration: 2,
+          ease: 'power2.out',
+          snap: { textContent: 1 },
+          scrollTrigger: {
+            trigger: element,
+            start: 'top 80%',
+            once: true,
+          }
+        });
+      }
+    });
+
+    // Section animations with stagger
+    gsap.utils.toArray('.section-label').forEach((element) => {
+      gsap.to(element, {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: element,
+          start: 'top 80%',
+          once: true,
+        }
+      });
+    });
+
+    gsap.utils.toArray('.section-title').forEach((element) => {
+      gsap.to(element, {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        ease: 'power2.out',
+        delay: 0.2,
+        scrollTrigger: {
+          trigger: element,
+          start: 'top 80%',
+          once: true,
+        }
+      });
+    });
+
+    // Mission cards staggered animation
+    gsap.utils.toArray('.mission-card').forEach((card, i) => {
+      gsap.to(card, {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        ease: 'back.out',
+        delay: i * 0.1,
+        scrollTrigger: {
+          trigger: card,
+          start: 'top 80%',
+          once: true,
+        }
+      });
+    });
+
+    // Feature cards with stagger
+    gsap.utils.toArray('.feature-card').forEach((card, i) => {
+      gsap.to(card, {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        ease: 'back.out',
+        delay: i * 0.15,
+        scrollTrigger: {
+          trigger: card,
+          start: 'top 80%',
+          once: true,
+        }
+      });
+    });
+
+    // Testimonial cards slide in
+    gsap.utils.toArray('.testimonial-card').forEach((card, i) => {
+      gsap.to(card, {
+        opacity: 1,
+        x: 0,
+        duration: 0.8,
+        ease: 'power2.out',
+        delay: i * 0.2,
+        scrollTrigger: {
+          trigger: card,
+          start: 'top 80%',
+          once: true,
+        }
+      });
+    });
+
+    // CTA section animations
+    gsap.to('.cta-title', {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      ease: 'power2.out',
+      scrollTrigger: {
+        trigger: '.cta-title',
+        start: 'top 80%',
+        once: true,
+      }
+    });
+
+    gsap.to('.cta-subtitle', {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      ease: 'power2.out',
+      delay: 0.2,
+      scrollTrigger: {
+        trigger: '.cta-subtitle',
+        start: 'top 80%',
+        once: true,
+      }
+    });
+
+    gsap.to('.cta-button', {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      ease: 'power2.out',
+      delay: 0.4,
+      scrollTrigger: {
+        trigger: '.cta-button',
+        start: 'top 80%',
+        once: true,
+      }
+    });
+  </script>
+
   <style>
-    @keyframes float {
-      0%, 100% { transform: translateY(0px) translateX(0px); }
-      25% { transform: translateY(-30px) translateX(20px); }
-      50% { transform: translateY(-60px) translateX(-20px); }
-      75% { transform: translateY(-30px) translateX(20px); }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
     }
 
-    @keyframes slideUp {
-      from {
-        opacity: 0;
-        transform: translateY(40px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+    .parallax-bg {
+      will-change: transform;
     }
   </style>
 </Layout>

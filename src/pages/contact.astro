@@ -1,56 +1,89 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
-import SectionHeading from '../components/SectionHeading.astro';
-import ScrollReveal from '../components/ScrollReveal.astro';
 import Footer from '../components/Footer.astro';
 ---
 
 <Layout title="Contact XPRTS">
   <Navbar />
   <main>
-    <section class="h-80 flex items-center justify-center bg-bg-light pt-40">
-      <div class="container mx-auto px-4 text-center">
-        <h1 class="text-5xl md:text-6xl font-serif font-bold">Get in Touch</h1>
-        <p class="text-xl text-text-secondary mt-4">Let's discuss your project.</p>
+    <!-- Hero -->
+    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); min-height: 60vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+      <div style="max-width: 56rem; margin: 0 auto; text-align: center;">
+        <h1 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1.5rem; font-weight: bold;">Get in Touch</h1>
+        <p style="color: #B8BCC6; font-size: 1.1rem;">Ready to discuss how XPRTS can support your strategic goals? Let's connect.</p>
       </div>
     </section>
 
-    <section class="section-padding">
-      <div class="container mx-auto px-4">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-          <ScrollReveal>
-            <div>
-              <h2 class="text-3xl font-serif font-bold mb-8">Contact Information</h2>
-              <div class="space-y-8">
-                <div><h4 class="font-serif font-bold mb-2 text-accent-gold">Phone</h4><p class="text-text-secondary">(555) 123-4567</p></div>
-                <div><h4 class="font-serif font-bold mb-2 text-accent-gold">Email</h4><p class="text-text-secondary">hello@xprts.com</p></div>
-                <div><h4 class="font-serif font-bold mb-2 text-accent-gold">Office</h4><p class="text-text-secondary">123 Business Avenue<br/>Suite 500<br/>New York, NY 10001</p></div>
-              </div>
+    <!-- Contact Section -->
+    <section style="background-color: #0D0F14; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+      <div style="max-width: 72rem; margin: 0 auto;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+          <!-- Contact Info -->
+          <div>
+            <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.25rem; margin-bottom: 2rem; font-weight: bold;">Contact Information</h2>
+            
+            <div style="margin-bottom: 2rem;">
+              <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: bold;">Phone</h3>
+              <a href="tel:+15551234567" style="color: #B8BCC6; font-size: 1rem; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#B8BCC6'">(555) 123-4567</a>
             </div>
-          </ScrollReveal>
 
-          <ScrollReveal delay={200}>
-            <form class="space-y-6 p-8 bg-bg-light rounded-lg border border-gold/20" netlify name="contact">
-              <input type="hidden" name="form-name" value="contact" />
+            <div style="margin-bottom: 2rem;">
+              <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: bold;">Email</h3>
+              <a href="mailto:hello@xprts.com" style="color: #B8BCC6; font-size: 1rem; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#B8BCC6'">hello@xprts.com</a>
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+              <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: bold;">Website</h3>
+              <a href="https://www.xprts.co" style="color: #B8BCC6; font-size: 1rem; text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#B8BCC6'">www.xprts.co</a>
+            </div>
+
+            <div style="padding: 1.5rem; border-radius: 8px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, rgba(201, 168, 76, 0.02) 100%); border: 1px solid rgba(201, 168, 76, 0.15);">
+              <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">
+                Whether you have questions, need a consultation, or want to discuss a potential project, we'd love to hear from you. Reach out using any of the methods above or fill out the form to the right.
+              </p>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div>
+            <form style="display: flex; flex-direction: column; gap: 1.5rem;">
               <div>
-                <label class="block text-sm font-semibold mb-2">Name</label>
-                <input type="text" name="name" required class="w-full px-4 py-2 bg-dark border border-gold/30 rounded-lg text-text-primary focus:outline-none focus:border-gold transition" />
+                <label style="display: block; color: #C9A84C; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem;">Name</label>
+                <input type="text" placeholder="Your Name" style="width: 100%; padding: 0.75rem 1rem; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.2); border-radius: 6px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.2)'; this.style.boxShadow='none'" />
               </div>
+
               <div>
-                <label class="block text-sm font-semibold mb-2">Email</label>
-                <input type="email" name="email" required class="w-full px-4 py-2 bg-dark border border-gold/30 rounded-lg text-text-primary focus:outline-none focus:border-gold transition" />
+                <label style="display: block; color: #C9A84C; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem;">Company</label>
+                <input type="text" placeholder="Your Company" style="width: 100%; padding: 0.75rem 1rem; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.2); border-radius: 6px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.2)'; this.style.boxShadow='none'" />
               </div>
+
               <div>
-                <label class="block text-sm font-semibold mb-2">Message</label>
-                <textarea name="message" required rows={5} class="w-full px-4 py-2 bg-dark border border-gold/30 rounded-lg text-text-primary focus:outline-none focus:border-gold transition resize-none"></textarea>
+                <label style="display: block; color: #C9A84C; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem;">Email</label>
+                <input type="email" placeholder="your@email.com" style="width: 100%; padding: 0.75rem 1rem; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.2); border-radius: 6px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.2)'; this.style.boxShadow='none'" />
               </div>
-              <button type="submit" class="btn btn-filled w-full">Send Message</button>
+
+              <div>
+                <label style="display: block; color: #C9A84C; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem;">Message</label>
+                <textarea placeholder="Tell us about your project or inquiry..." style="width: 100%; padding: 0.75rem 1rem; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.2); border-radius: 6px; color: #FFFFFF; font-family: inherit; font-size: 0.95rem; min-height: 150px; resize: vertical; transition: all 0.3s ease;" onfocus="this.style.borderColor='rgba(201, 168, 76, 0.6)'; this.style.boxShadow='0 0 0 3px rgba(201, 168, 76, 0.1)'" onblur="this.style.borderColor='rgba(201, 168, 76, 0.2)'; this.style.boxShadow='none'"></textarea>
+              </div>
+
+              <button type="submit" style="padding: 1rem 2rem; background-color: #C9A84C; color: #0D0F14; font-weight: 600; border-radius: 6px; border: 2px solid #C9A84C; cursor: pointer; font-size: 0.95rem; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='#E0C074'; this.style.transform='translateY(-2px)'; this.style.boxShadow='0 4px 12px rgba(224, 192, 116, 0.3)'" onmouseout="this.style.backgroundColor='#C9A84C'; this.style.transform='translateY(0)'; this.style.boxShadow='none'">Send Message</button>
             </form>
-          </ScrollReveal>
+          </div>
         </div>
       </div>
     </section>
+
+    <!-- CTA -->
+    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); padding-top: 4rem; padding-bottom: 4rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center; border-top: 1px solid rgba(201, 168, 76, 0.1);">
+      <div style="max-width: 56rem; margin: 0 auto;">
+        <p style="color: #B8BCC6; font-size: 1rem; line-height: 1.8;">
+          We typically respond to inquiries within 24 hours. Looking forward to connecting with you soon!
+        </p>
+      </div>
+    </section>
   </main>
+
   <Footer />
 </Layout>

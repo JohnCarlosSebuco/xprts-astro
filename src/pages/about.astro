@@ -1,49 +1,88 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
-import SectionHeading from '../components/SectionHeading.astro';
-import ScrollReveal from '../components/ScrollReveal.astro';
 import Footer from '../components/Footer.astro';
 ---
 
 <Layout title="About XPRTS">
   <Navbar />
   <main>
-    <section class="h-80 flex items-center justify-center bg-bg-light pt-40">
-      <div class="container mx-auto px-4 text-center">
-        <h1 class="text-5xl md:text-6xl font-serif font-bold">About XPRTS</h1>
-        <p class="text-xl text-text-secondary mt-4">Trusted by leading organizations since our founding.</p>
+    <!-- Hero -->
+    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); min-height: 70vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+      <div style="max-width: 56rem; margin: 0 auto; text-align: center;">
+        <h1 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1.5rem; font-weight: bold;">About XPRTS</h1>
+        <p style="color: #B8BCC6; font-size: 1.1rem;">Trusted by leading organizations across federal, commercial, and international markets since our founding.</p>
       </div>
     </section>
 
-    <section class="section-padding">
-      <div class="container mx-auto px-4">
-        <SectionHeading title="Built on Expertise & Trust" subtitle="Delivering strategic solutions that drive real business growth." />
-        <ScrollReveal>
-          <p class="text-text-secondary mt-6 leading-relaxed max-w-2xl mx-auto">
-            XPRTS was founded to deliver strategic solutions that drive real business growth. We believe successful organizations are built on understanding, assessment, and thoughtful execution. Our team brings decades of combined experience, delivering results with honesty and integrity at every step.
-          </p>
-        </ScrollReveal>
+    <!-- Story -->
+    <section style="background-color: #0D0F14; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+      <div style="max-width: 72rem; margin: 0 auto;">
+        <div style="text-align: center; margin-bottom: 3rem;">
+          <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1rem; font-weight: bold;">Our Story</h2>
+          <p style="color: #C9A84C; font-size: 0.9rem; font-weight: bold; letter-spacing: 1px; text-transform: uppercase;">Built on Expertise & Trust</p>
+        </div>
+        <p style="color: #B8BCC6; font-size: 1.05rem; line-height: 1.8; max-width: 700px; margin: 0 auto;">
+          XPRTS was founded on a simple principle: successful organizations are built on understanding, assessment, and thoughtful execution. Our team brings decades of combined experience delivering strategic solutions that drive real business growth. We've worked with defense contractors, federal agencies, and commercial enterprises to transform rough estimates into polished, comprehensive proposals that win business.
+        </p>
       </div>
     </section>
 
-    <section class="section-padding bg-bg-light">
-      <div class="container mx-auto px-4">
-        <SectionHeading label="Values" title="Our Core Principles" />
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
-          <ScrollReveal><div class="p-8 bg-dark rounded-lg border border-gold/20"><h3 class="text-2xl font-serif font-bold mb-4">Honesty & Integrity</h3><p class="text-text-secondary">Transparent communication and ethical practices in every relationship.</p></div></ScrollReveal>
-          <ScrollReveal delay={100}><div class="p-8 bg-dark rounded-lg border border-gold/20"><h3 class="text-2xl font-serif font-bold mb-4">Excellence</h3><p class="text-text-secondary">Committed to delivering highest quality solutions and outcomes.</p></div></ScrollReveal>
-          <ScrollReveal delay={200}><div class="p-8 bg-dark rounded-lg border border-gold/20"><h3 class="text-2xl font-serif font-bold mb-4">Partnership</h3><p class="text-text-secondary">Fully invested in your growth. Seamless integration with your team.</p></div></ScrollReveal>
+    <!-- Values -->
+    <section style="background-color: #1A1D26; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; border-top: 1px solid rgba(201, 168, 76, 0.1); border-bottom: 1px solid rgba(201, 168, 76, 0.1);">
+      <div style="max-width: 72rem; margin: 0 auto;">
+        <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 3rem; font-weight: bold; text-align: center;">Our Values</h2>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem;">
+          <div style="padding: 2rem; border-radius: 8px; background-color: rgba(201, 168, 76, 0.05); border: 1px solid rgba(201, 168, 76, 0.2);">
+            <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Honesty</h3>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">We believe in transparent communication and honest assessment of challenges and opportunities.</p>
+          </div>
+          <div style="padding: 2rem; border-radius: 8px; background-color: rgba(201, 168, 76, 0.05); border: 1px solid rgba(201, 168, 76, 0.2);">
+            <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Integrity</h3>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">Our commitment to excellence and ethical practices guides every project and client relationship.</p>
+          </div>
+          <div style="padding: 2rem; border-radius: 8px; background-color: rgba(201, 168, 76, 0.05); border: 1px solid rgba(201, 168, 76, 0.2);">
+            <h3 style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Impact</h3>
+            <p style="color: #B8BCC6; font-size: 0.95rem; line-height: 1.6;">We measure success by the real, measurable results we deliver for our clients.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="py-20 text-center bg-dark border-t border-gold/20">
-      <div class="container mx-auto px-4">
-        <h2 class="text-4xl font-serif font-bold mb-4">Ready to Partner?</h2>
-        <a href="/contact" class="btn btn-filled">Get in Touch</a>
+    <!-- Commitment -->
+    <section style="background-color: #0D0F14; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+      <div style="max-width: 72rem; margin: 0 auto;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+          <div>
+            <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.25rem; margin-bottom: 1.5rem; font-weight: bold;">Our Commitment</h2>
+            <p style="color: #B8BCC6; font-size: 1rem; line-height: 1.8; margin-bottom: 1rem;">
+              We are committed to being more than consultants—we are partners in your growth. Whether you need proposal support, pricing strategy development, or guidance on foreign market entry, we bring the same dedication, expertise, and attention to detail to every engagement.
+            </p>
+            <p style="color: #B8BCC6; font-size: 1rem; line-height: 1.8;">
+              Our goal is simple: help you achieve your strategic objectives with confidence and clarity.
+            </p>
+          </div>
+          <div style="padding: 2rem; border-radius: 8px; background: linear-gradient(135deg, rgba(201, 168, 76, 0.1) 0%, rgba(201, 168, 76, 0.05) 100%); border: 1px solid rgba(201, 168, 76, 0.2);">
+            <p style="color: #C9A84C; font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: bold; font-style: italic; line-height: 1.8;">
+              "From crayon sketch to professional art—that's what we do. We transform your vision into polished, winning strategies."
+            </p>
+            <p style="color: #B8BCC6; font-size: 0.9rem; margin-top: 1rem;">— Director of Solutions, $1B Federal Contractor</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center;">
+      <div style="max-width: 56rem; margin: 0 auto;">
+        <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1.5rem; font-weight: bold;">Let's Work Together</h2>
+        <p style="color: #B8BCC6; font-size: 1.05rem; margin-bottom: 2rem; line-height: 1.8;">
+          Ready to discuss how XPRTS can support your strategic goals?
+        </p>
+        <a href="/contact" style="display: inline-block; padding: 1rem 2.5rem; background-color: #C9A84C; color: #0D0F14; font-weight: 600; border-radius: 6px; text-decoration: none; font-size: 0.95rem;">Schedule a Consultation</a>
       </div>
     </section>
   </main>
+
   <Footer />
 </Layout>

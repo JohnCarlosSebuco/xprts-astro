@@ -1,50 +1,93 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
-import SectionHeading from '../components/SectionHeading.astro';
-import ScrollReveal from '../components/ScrollReveal.astro';
 import Footer from '../components/Footer.astro';
 ---
 
-<Layout title="Work — Case Studies | XPRTS">
+<Layout title="Case Studies — XPRTS">
   <Navbar />
   <main>
-    <section class="h-80 flex items-center justify-center bg-bg-light pt-40">
-      <div class="container mx-auto px-4 text-center">
-        <h1 class="text-5xl md:text-6xl font-serif font-bold">Our Work</h1>
-        <p class="text-xl text-text-secondary mt-4">Proven success across diverse industries.</p>
+    <!-- Hero -->
+    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); min-height: 70vh; display: flex; align-items: center; justify-content: center; padding-top: 8rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+      <div style="max-width: 56rem; margin: 0 auto; text-align: center;">
+        <h1 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 1.5rem; font-weight: bold;">Case Studies</h1>
+        <p style="color: #B8BCC6; font-size: 1.1rem;">Real results from real clients across diverse industries and markets.</p>
       </div>
     </section>
 
-    <section class="section-padding">
-      <div class="container mx-auto px-4">
-        <SectionHeading title="Case Studies" subtitle="Real projects, real results." />
-        <div class="space-y-16 mt-12">
-          <ScrollReveal><div class="p-8 bg-bg-light rounded-lg"><h3 class="text-3xl font-serif font-bold mb-4">Foreign Market Entry</h3><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Challenge:</strong> Mid-size consulting firm needed to expand internationally.</p><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Solution:</strong> Developed market entry strategy and tender guidance.</p><p class="text-text-secondary"><strong class="text-accent-gold">Outcome:</strong> Successfully entered new market with $2.5M in initial contracts.</p></div></ScrollReveal>
-          <ScrollReveal delay={100}><div class="p-8 bg-bg-light rounded-lg"><h3 class="text-3xl font-serif font-bold mb-4">Major Bank Procurement</h3><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Challenge:</strong> Critical once-a-decade procurement with complex requirements.</p><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Solution:</strong> Strategic pricing support and proposal development.</p><p class="text-text-secondary"><strong class="text-accent-gold">Outcome:</strong> Won $15M contract with major financial institution.</p></div></ScrollReveal>
-          <ScrollReveal delay={200}><div class="p-8 bg-bg-light rounded-lg"><h3 class="text-3xl font-serif font-bold mb-4">GOCO Agency Transition</h3><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Challenge:</strong> Government facility transitioning to new operating model.</p><p class="text-text-secondary mb-2"><strong class="text-accent-gold">Solution:</strong> Designed policies and processes for contract decision-making.</p><p class="text-text-secondary"><strong class="text-accent-gold">Outcome:</strong> Seamless transition with 12% cost reduction.</p></div></ScrollReveal>
+    <!-- Case Studies Grid -->
+    <section style="background-color: #0D0F14; padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem;">
+      <div style="max-width: 72rem; margin: 0 auto;">
+        <div style="display: grid; grid-template-columns: 1fr; gap: 2.5rem;">
+          <!-- Case Study 1 -->
+          <div style="padding: 2.5rem; border-radius: 8px; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+              <span style="display: inline-block; padding: 0.5rem 1rem; background-color: #C9A84C; color: #0D0F14; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">Defense & Government</span>
+            </div>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Proposal Excellence Program</h3>
+            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Challenge:</strong> A defense contractor needed to improve proposal quality and win rates across multiple contract vehicles.</p>
+            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Solution:</strong> Implemented comprehensive proposal support, pricing strategy refinement, and management review processes.</p>
+            <p style="color: #C9A84C;"><strong>Result:</strong> 35% increase in win rate; partnerships spanning 25+ years and counting.</p>
+          </div>
+
+          <!-- Case Study 2 -->
+          <div style="padding: 2.5rem; border-radius: 8px; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+              <span style="display: inline-block; padding: 0.5rem 1rem; background-color: #C9A84C; color: #0D0F14; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">Federal Services</span>
+            </div>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">From Sketch to Submission</h3>
+            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Challenge:</strong> A $1B federal services contractor had rough estimates and needed polished, comprehensive proposals.</p>
+            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Solution:</strong> Transformed raw content into professional proposals with strategic messaging and compelling visual design.</p>
+            <p style="color: #C9A84C;"><strong>Result:</strong> "Her impact was turning our sketch into art." Successful submissions across multiple opportunities.</p>
+          </div>
+
+          <!-- Case Study 3 -->
+          <div style="padding: 2.5rem; border-radius: 8px; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+              <span style="display: inline-block; padding: 0.5rem 1rem; background-color: #C9A84C; color: #0D0F14; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">Commercial & International</span>
+            </div>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">International Market Expansion</h3>
+            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Challenge:</strong> An established firm wanted to expand into new international markets but lacked strategy and expertise.</p>
+            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Solution:</strong> Conducted market assessment, developed entry strategy, and provided ongoing business development support.</p>
+            <p style="color: #C9A84C;"><strong>Result:</strong> Successfully established operations in three new markets within 18 months.</p>
+          </div>
+
+          <!-- Case Study 4 -->
+          <div style="padding: 2.5rem; border-radius: 8px; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+              <span style="display: inline-block; padding: 0.5rem 1rem; background-color: #C9A84C; color: #0D0F14; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">Federal Transition</span>
+            </div>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">SB/8(a) Federal Transition</h3>
+            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Challenge:</strong> A small business needed to navigate the complex transition out of the 8(a) program while growing revenue.</p>
+            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Solution:</strong> Provided strategic planning, business development support, and operational guidance throughout the transition period.</p>
+            <p style="color: #C9A84C;"><strong>Result:</strong> Successful transition with sustained revenue growth and expanded market reach.</p>
+          </div>
+
+          <!-- Case Study 5 -->
+          <div style="padding: 2.5rem; border-radius: 8px; background-color: #1A1D26; border: 1px solid rgba(201, 168, 76, 0.15); transition: all 0.3s ease;" onmouseover="this.style.borderColor='rgba(201, 168, 76, 0.4)'; this.style.boxShadow='0 8px 24px rgba(201, 168, 76, 0.1)'" onmouseout="this.style.borderColor='rgba(201, 168, 76, 0.15)'; this.style.boxShadow='none'">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+              <span style="display: inline-block; padding: 0.5rem 1rem; background-color: #C9A84C; color: #0D0F14; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">Pricing Strategy</span>
+            </div>
+            <h3 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold;">Executive Compensation Restructuring</h3>
+            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Challenge:</strong> A contractor needed to optimize executive compensation packages while remaining competitive.</p>
+            <p style="color: #B8BCC6; margin-bottom: 1rem;"><strong>Solution:</strong> Analyzed market data, assessed indirect costs, and developed optimized compensation structures.</p>
+            <p style="color: #C9A84C;"><strong>Result:</strong> Improved compensation structure that enhanced competitiveness while maintaining profitability.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section-padding bg-bg-light">
-      <div class="container mx-auto px-4">
-        <SectionHeading label="Impact" title="By The Numbers" />
-        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mt-12">
-          <ScrollReveal><div class="text-center p-8 bg-dark rounded-lg"><p class="text-5xl font-serif font-bold text-accent-gold">$100M+</p><p class="text-text-secondary">Contract Value</p></div></ScrollReveal>
-          <ScrollReveal delay={100}><div class="text-center p-8 bg-dark rounded-lg"><p class="text-5xl font-serif font-bold text-accent-gold">50+</p><p class="text-text-secondary">Projects</p></div></ScrollReveal>
-          <ScrollReveal delay={200}><div class="text-center p-8 bg-dark rounded-lg"><p class="text-5xl font-serif font-bold text-accent-gold">95%</p><p class="text-text-secondary">Satisfaction</p></div></ScrollReveal>
-          <ScrollReveal delay={300}><div class="text-center p-8 bg-dark rounded-lg"><p class="text-5xl font-serif font-bold text-accent-gold">12+</p><p class="text-text-secondary">Years Avg</p></div></ScrollReveal>
-        </div>
-      </div>
-    </section>
-
-    <section class="py-20 text-center bg-dark border-t border-gold/20">
-      <div class="container mx-auto px-4">
-        <h2 class="text-4xl font-serif font-bold mb-4">Ready to Succeed?</h2>
-        <a href="/contact" class="btn btn-filled">Start Your Project</a>
+    <!-- CTA -->
+    <section style="background: linear-gradient(135deg, #0D0F14 0%, #1A1D26 100%); padding-top: 5rem; padding-bottom: 5rem; padding-left: 1.5rem; padding-right: 1.5rem; text-align: center;">
+      <div style="max-width: 56rem; margin: 0 auto;">
+        <h2 style="color: #FFFFFF; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1.5rem; font-weight: bold;">Ready to Create Your Success Story?</h2>
+        <p style="color: #B8BCC6; font-size: 1.05rem; margin-bottom: 2rem; line-height: 1.8;">
+          Let's discuss how XPRTS can help you achieve your strategic objectives.
+        </p>
+        <a href="/contact" style="display: inline-block; padding: 1rem 2.5rem; background-color: #C9A84C; color: #0D0F14; font-weight: 600; border-radius: 6px; text-decoration: none; font-size: 0.95rem;">Start a Conversation</a>
       </div>
     </section>
   </main>
+
   <Footer />
 </Layout>

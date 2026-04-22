@@ -1,18 +1,59 @@
 ---
 ---
 
-<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 50; background-color: #0D0F14; border-bottom: 1px solid rgba(201, 168, 76, 0.2);">
+<nav id="navbar" style="position: fixed; top: 0; left: 0; right: 0; z-index: 50; background-color: rgba(13, 15, 20, 0.95); border-bottom: 1px solid rgba(201, 168, 76, 0.15); backdrop-filter: blur(10px); transition: all 0.3s ease;">
   <div style="max-width: 1280px; margin: 0 auto; padding: 1rem 1.5rem; display: flex; align-items: center; justify-content: space-between;">
-    <a href="/" style="font-size: 1.5rem; font-weight: bold; color: #E0C074; font-family: 'Playfair Display', serif; text-decoration: none;">
+    <a href="/" style="font-size: 1.5rem; font-weight: bold; color: #E0C074; font-family: 'Playfair Display', serif; text-decoration: none; letter-spacing: 1px;">
       XPRTS
     </a>
 
-    <div style="display: flex; gap: 2rem; align-items: center;">
-      <a href="/" style="font-size: 0.9rem; color: #E0C074; text-decoration: none;">Home</a>
-      <a href="/about" style="font-size: 0.9rem; color: #B8BCC6; text-decoration: none;">About</a>
-      <a href="/services" style="font-size: 0.9rem; color: #B8BCC6; text-decoration: none;">Services</a>
-      <a href="/work" style="font-size: 0.9rem; color: #B8BCC6; text-decoration: none;">Work</a>
-      <a href="/contact" style="font-size: 0.9rem; color: #B8BCC6; text-decoration: none;">Contact</a>
+    <div style="display: flex; gap: 2.5rem; align-items: center;">
+      <a href="/" style="font-size: 0.9rem; color: #E0C074; text-decoration: none; font-weight: 500; position: relative; padding-bottom: 0.5rem;">
+        Home
+        <span style="position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background-color: #E0C074; transition: all 0.3s ease;"></span>
+      </a>
+      <a href="/about" style="font-size: 0.9rem; color: #B8BCC6; text-decoration: none; font-weight: 500; position: relative; padding-bottom: 0.5rem; transition: color 0.3s ease;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#B8BCC6'">
+        About
+        <span style="position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background-color: #E0C074; transition: width 0.3s ease;" class="nav-underline"></span>
+      </a>
+      <a href="/services" style="font-size: 0.9rem; color: #B8BCC6; text-decoration: none; font-weight: 500; position: relative; padding-bottom: 0.5rem; transition: color 0.3s ease;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#B8BCC6'">
+        Services
+        <span style="position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background-color: #E0C074; transition: width 0.3s ease;" class="nav-underline"></span>
+      </a>
+      <a href="/work" style="font-size: 0.9rem; color: #B8BCC6; text-decoration: none; font-weight: 500; position: relative; padding-bottom: 0.5rem; transition: color 0.3s ease;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#B8BCC6'">
+        Work
+        <span style="position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background-color: #E0C074; transition: width 0.3s ease;" class="nav-underline"></span>
+      </a>
+      <a href="/contact" style="font-size: 0.9rem; color: #B8BCC6; text-decoration: none; font-weight: 500; position: relative; padding-bottom: 0.5rem; transition: color 0.3s ease;" onmouseover="this.style.color='#E0C074'" onmouseout="this.style.color='#B8BCC6'">
+        Contact
+        <span style="position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background-color: #E0C074; transition: width 0.3s ease;" class="nav-underline"></span>
+      </a>
     </div>
   </div>
 </nav>
+
+<script>
+  // Add hover effect to nav underlines
+  document.querySelectorAll('.nav-underline').forEach((underline) => {
+    const link = underline.parentElement;
+    link.addEventListener('mouseenter', () => {
+      underline.style.width = '100%';
+    });
+    link.addEventListener('mouseleave', () => {
+      underline.style.width = '0';
+    });
+  });
+
+  // Subtle navbar background on scroll
+  let lastScroll = 0;
+  window.addEventListener('scroll', () => {
+    const navbar = document.getElementById('navbar');
+    if (window.scrollY > 100) {
+      navbar.style.backgroundColor = 'rgba(13, 15, 20, 0.98)';
+      navbar.style.boxShadow = '0 4px 12px rgba(201, 168, 76, 0.05)';
+    } else {
+      navbar.style.backgroundColor = 'rgba(13, 15, 20, 0.95)';
+      navbar.style.boxShadow = 'none';
+    }
+  });
+</script>

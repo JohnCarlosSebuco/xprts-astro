@@ -21,6 +21,7 @@ const { title } = Astro.props;
   <body>
     <slot />
     <script>
+      // Scroll-reveal animations with Intersection Observer
       const observerOptions = {
         threshold: 0.15,
         rootMargin: '0px 0px -80px 0px'
@@ -35,15 +36,46 @@ const { title } = Astro.props;
         });
       }, observerOptions);
 
-      document.querySelectorAll('.scroll-reveal').forEach((el) => {
-        observer.observe(el);
-      });
+      const initScrollReveal = () => {
+        document.querySelectorAll('.scroll-reveal').forEach((el) => {
+          observer.observe(el);
+        });
+      };
+
+      // Parallax scroll effect for background elements
+      const initParallax = () => {
+        let ticking = false;
+        const parallaxElements = document.querySelectorAll('[data-parallax]');
+
+        const updateParallax = () => {
+          const scrollY = window.scrollY;
+          parallaxElements.forEach((el) => {
+            const speed = parseFloat(el.dataset.parallax) || 0.5;
+            const offset = scrollY * speed;
+            el.style.transform = `translateY(${offset}px)`;
+          });
+          ticking = false;
+        };
+
+        window.addEventListener('scroll', () => {
+          if (!ticking) {
+            window.requestAnimationFrame(updateParallax);
+            ticking = true;
+          }
+        });
+
+        updateParallax();
+      };
+
+      initScrollReveal();
+      initParallax();
 
       document.addEventListener('astro:after-swap', () => {
         document.querySelectorAll('.scroll-reveal').forEach((el) => {
           el.classList.remove('in-view');
           observer.observe(el);
         });
+        initParallax();
       });
     </script>
   </body>
